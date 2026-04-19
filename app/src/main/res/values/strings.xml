@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Фонарик</string>
+    <string name="toggle_flashlight">Переключить фонарик</string>
+    <string name="widget_name">Фонарик</string>
+    <string name="widget_description">Быстрое включение/выключение фонарика</string>
+</resources>

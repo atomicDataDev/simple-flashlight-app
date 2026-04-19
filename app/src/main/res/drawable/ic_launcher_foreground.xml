@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Луч света с затухающим градиентом -->
+    <path android:pathData="M44,44 L20,15 Q54,-5 88,15 L64,44 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="54" android:startY="44"
+                android:endX="54" android:endY="5"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#99FFEB3B" /> <!-- Яркий желтый (полупрозрачный) -->
+                <item android:offset="1.0" android:color="#00FFEB3B" /> <!-- Прозрачный -->
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Корпус фонарика -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M42,44 v6 l6,10 v25 c0,1.1 0.9,2 2,2 h8 c1.1,0 2,-0.9 2,-2 v-25 l6,-10 v-6 H42 z" />
+
+    <!-- Декоративная линия на "головке" фонарика (цвет совпадает с фоном) -->
+    <path
+        android:fillColor="#1A1A1A"
+        android:pathData="M42,47 h24 v1.5 h-24 z" />
+
+    <!-- Кнопка включения (цвет совпадает с фоном) -->
+    <path
+        android:fillColor="#1A1A1A"
+        android:pathData="M52,65 h4 v8 h-4 z" />
+
+</vector>
